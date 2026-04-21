@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Sutri Aniroh</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="assets/script.js" defer></script>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="container">
+            <h1>Sutri Aniroh</h1>
+            <nav>
+                <ul>
+                    <li><a href="#about">Tentang Saya</a></li>
+                    <li><a href="#portfolio">Portofolio</a></li>
+                    <li><a href="#testimonials">Testimoni</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <img src="assets/profile.png" alt="Foto Profil" class="profile-img">
+            <h2>Guru & Pengembang Web</h2>
+            <p>Selamat datang di portofolio saya! Saya adalah seorang guru di SMK Telkom Purwokerto yang juga mendalami dunia desain dan pengembangan web.</p>
+            <a href="#contact" class="btn">Hubungi Saya</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Tentang Saya</h2>
+            <p>Saya memiliki pengalaman dalam mengajar pemrograman web dan desain UI/UX. Saya senang membantu siswa dan menciptakan proyek digital yang bermanfaat.</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2>Portofolio</h2>
+            <div class="portfolio-items">
+                <div class="item">
+                    <img src="assets/project1.jpg" alt="Project 1">
+                    <h3>Website Sekolah</h3>
+                </div>
+                <div class="item">
+                    <img src="assets/project2.jpg" alt="Project 2">
+                    <h3>Landing Page Produk</h3>
+                </div>
+                <div class="item">
+                    <img src="assets/project3.jpg" alt="Project 3">
+                    <h3>Aplikasi UI/UX</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2>Testimoni</h2>
+            <div class="testimonial-item">
+                <p>"Bu Sutri adalah guru yang sangat inovatif dan membantu saya memahami pemrograman dengan lebih mudah!"</p>
+                <h4>- Siswa</h4>
+            </div>
+            <div class="testimonial-item">
+                <p>"Situs web yang dibuat Bu Sutri sangat profesional dan elegan!"</p>
+                <h4>- Klien</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Hubungi Saya</h2>
+            <form action="process_contact.php" method="post">
+                <input type="text" name="nama" placeholder="Nama Anda" required>
+                <input type="email" name="email" placeholder="Email Anda" required>
+                <textarea name="pesan" placeholder="Pesan Anda" required></textarea>
+                <button type="submit" class="btn">Kirim</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Sutri Aniroh | Dibuat dengan ❤️</p>
+        </div>
+    </footer>
+
+</body>
+</html>
